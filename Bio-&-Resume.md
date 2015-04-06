@@ -11,3 +11,5 @@ A short 100 word bio about myself
 ## Experience
 
 ## Skill Set
+* Cloud and ob
+* Design and build stuff
