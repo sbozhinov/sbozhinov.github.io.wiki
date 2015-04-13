@@ -1,5 +1,5 @@
 # Bio
-A short 100 word bio about myself
+I am a student at Eastern Washington University, I am taking this class to learn and improve my web design skills.
 
 # Resume
 
