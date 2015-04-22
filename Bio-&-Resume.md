@@ -1,5 +1,5 @@
 # Bio
-I am a student at Eastern Washington University, I am taking this class to learn and improve my web design skills. Currently I am in a Computer Information Systems program.
+I am a student at Eastern Washington University, I am taking this class to learn and improve my web design skills. Currently I am in a Computer Information Systems program. I like working out, watching tv shows playing video games.
 
 # Resume
 
